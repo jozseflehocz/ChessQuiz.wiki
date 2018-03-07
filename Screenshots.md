@@ -1,11 +1,12 @@
 # Vertical
 ## Top
-![Vertical 1.](https://github.com/jozseflehocz/ChessQuiz/blob/master/Screenshot_2018-03-07-22-12-48.png)
+![Vertical Top](https://github.com/jozseflehocz/ChessQuiz/blob/master/Screenshot_2018-03-07-22-12-48.png)
 ## Bottom
-![Vertical 2.](https://github.com/jozseflehocz/ChessQuiz/blob/master/Screenshot_2018-03-07-22-13-59.png)
+![Vertical Bottom](https://github.com/jozseflehocz/ChessQuiz/blob/master/Screenshot_2018-03-07-22-13-59.png)
 # Horizontal
 ## Top
-![Horizontal 1.](https://github.com/jozseflehocz/ChessQuiz/blob/master/Screenshot_2018-03-07-22-14-25.png)
+![Horizontal Top](https://github.com/jozseflehocz/ChessQuiz/blob/master/Screenshot_2018-03-07-22-14-25.png)
 ## Middle
 ![Horizontal Middle](https://github.com/jozseflehocz/ChessQuiz/blob/master/Screenshot_2018-03-07-22-14-43.png)
 ## Bottom
+![Horizontal Bottom](https://github.com/jozseflehocz/ChessQuiz/blob/master/Screenshot_2018-03-07-22-15-05.png)
