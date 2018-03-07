@@ -1,1 +1,1 @@
-![Img1](https://github.com/jozseflehocz/ChessQuiz/blob/master/Screenshot_2018-03-07-22-12-48.png)
+![Vertical 1.](https://github.com/jozseflehocz/ChessQuiz/blob/master/Screenshot_2018-03-07-22-12-48.png)
