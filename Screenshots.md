@@ -7,4 +7,5 @@
 ## Top
 ![Horizontal 1.](https://github.com/jozseflehocz/ChessQuiz/blob/master/Screenshot_2018-03-07-22-14-25.png)
 ## Middle
+![Horizontal Middle](https://github.com/jozseflehocz/ChessQuiz/blob/master/Screenshot_2018-03-07-22-14-43.png)
 ## Bottom
